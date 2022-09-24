@@ -1,0 +1,2 @@
+La primer reunion se llevo a cabo el dia 24 de septiembre de manera virtual entre todos los integrantes del grupo. En primer lugar revisamos los documentos subidos en la plataforma github,organizamos además las tareas que se llevaran a cabo en los próximos días. En 4 días nos reuniremos para el siguiente sprint de la misma modalidad para revisar los avances y realizar las correcciones correspondientes entre todo el equipo. 
+El equipo se inició con 10 integrantes pero sufrimos la baja de 1 participante quién abandonó el equipo. 
