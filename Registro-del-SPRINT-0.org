@@ -18,7 +18,7 @@ En primer lugar revisamos los documentos subidos en la plataforma github,organiz
 
 ``````**Review**````````
 
-
+En el dia de la fecha 28/09 nos reunimos con el equipo de trabajo :  revisamos las issues ,realizamos modificaciones, dividimos las tareas pendientes y coordinamos para realizar una nueva reunión para el 30/09.  
 
 
 
