@@ -8,3 +8,10 @@ El día 28-09 nos reunimos nuevamente de manera virtual como acordamos en la pri
 - Se dividieron actividades pendientes en dos grupos de 5 integrantes para terminar de definir los requerimientos que quedarán reflejados en el IEEE830 e idear el mapa del sitio. Se compartieron ejemplos de requerimientos en el grupo de Whatsapp.
 - Se consultará al profesor en la próxima clase del día 29-09 sobre las tareas dentro de las Historias de Usuarios (#TK01).
 - Nos volveremos a reunir el día Viernes 30-09 para revisar los puntos antes mencionados.
+
+## 3ra Meeting:
+El día 30-09 se realizó la 3er reunión virtual donde vimos los siguientes puntos.
+- Se creo mapa del sitio web.
+- Se asignaron tareas (TK) para cada integrante relacionadas con las US vistas en las meeting anteriores para luego cargarlas en las issues.
+- Se acordó la participación de algunos integrantes para armar las Especificación de requerimientos de software IEEE830.
+- Se acordó nueva reunión para el día Domingo 02-10 a las 20hs para revisar los puntos anteriores y finalizar con el Sprint 0.
