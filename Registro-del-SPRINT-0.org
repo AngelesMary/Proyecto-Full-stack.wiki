@@ -1,34 +1,3 @@
 Welcome to the Project-Full-stack wiki!
 
 
-`````**Planning**````
-
-
-El proyecto será para un potencial cliente al cual le crearán la App con registro de Usuario  y posterior login con datos exclusivos, y un futuro ecommerce/tienda virtual/ carrito de compra.
-
-Siempre teniendo como meta que sea innovador y diferenciador con respecto al mercado para su posterior comercialización.
-
-
- ``````**Daily**``````
-
-En primer lugar revisamos los documentos subidos en la plataforma github,organizamos además las tareas que se llevarán a cabo en los próximos días.
-
-
-
-
-``````**Review**````````
-
-En el dia de la fecha 28/09 nos reunimos con el equipo de trabajo :  revisamos las issues ,realizamos modificaciones, dividimos las tareas pendientes y coordinamos para realizar una nueva reunión para el 30/09.  
-
-
-
-
-
-````````**Retrospective**```````` 
-
-Finalizamos el sprint 0 y logramos ser eficientes en tiempo y forma.
-
-
-
-
-
