@@ -19,6 +19,6 @@ Abstracción y Modularización en MVC.
 3ra Meeting
 ------------
 
-El dia 14 de octubre nos reunimos para evaluar el avance del proyecto, aclaramos dudas sobre cómo elaborar el backend y CSS, también definimos los tiempos de entrega para realizar posibles modificaciones y poder subir los archivos finales al main.
+El dia 14 de octubre nos reunimos para evaluar el avance del proyecto, aclaramos dudas sobre cómo elaborar el Backend y CSS, también definimos los tiempos de entrega para realizar posibles modificaciones y poder subir los archivos finales al main.
    
 
