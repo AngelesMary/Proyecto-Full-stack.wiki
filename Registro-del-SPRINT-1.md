@@ -24,5 +24,6 @@ El dia 14 de octubre nos reunimos para evaluar el avance del proyecto, aclaramos
 4ta Meeting
 ------------
 
-El día 17 de octubre nos reunimos por última vez para hacer la revisión final y realizar algunas correcciones.Hemos cerrado el sprint 1 con mucho éxito.
+El día 17 de octubre nos reunimos por última vez para hacer la revisión final y realizar algunas correcciones.
+Hemos finalizado el Sprint 1 con mucho éxito.
 
