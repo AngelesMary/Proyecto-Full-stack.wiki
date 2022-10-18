@@ -20,5 +20,9 @@ Abstracción y Modularización en MVC.
 ------------
 
 El dia 14 de octubre nos reunimos para evaluar el avance del proyecto, aclaramos dudas sobre cómo elaborar el Backend y CSS, también definimos los tiempos de entrega para realizar posibles modificaciones y poder subir los archivos finales al main.
-   
+ 
+4ta Meeting
+------------
+
+El día 17 de octubre nos reunimos por última vez para hacer la revisión final y realizar algunas correcciones.Hemos cerrado el sprint 1 con mucho éxito.
 
