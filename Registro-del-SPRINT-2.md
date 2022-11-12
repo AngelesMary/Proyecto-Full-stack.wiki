@@ -15,4 +15,8 @@ El dia 26 de octubre realizamos una reunión en donde decidimos realizar varios 
 
 El dia 28 de octubre realizamos la reunión planeada, en ella cada integrante planteó su avance en la tarea que le corresponde, se habló de la adquisición del hosting, avanzamos en los detalles de javascript y base de datos.
 Logramos reordenar los cambios para que el equipo pueda trabajar en sintonía. 
+
+# 4ta Meeting
+
+El día 12 de Noviembre nos reunimos todos los integrantes para verificar la finalización del proyecto verificando los puntos mencionados en el documento, realizamos algunas correcciones y nos disponemos a grabar la presentación de nuestro proyecto.
  
